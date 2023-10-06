@@ -1,6 +1,6 @@
 Andrés:
 
-![image](https://github.com/ddragnell/hello-webapp-230824114908/assets/45155966/ec1a15e2-abff-4b36-87a2-79c4721e8b9d)
+![image](https://github.com/ddragnell/hello-webapp-230824114908/assets/45155966/9e6a2c62-8062-496a-944b-88cdab0a0cab)
 
 
 
